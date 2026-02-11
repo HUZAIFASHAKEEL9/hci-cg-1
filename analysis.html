@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Character encoding for consistent rendering -->
+  <meta charset="UTF-8">
+
+  <!-- Page title shown in browser tab and announced by screen readers -->
+  <title>Interaction Analysis | Norman vs. GOMS</title>
+
+  <style>
+    body {
+      font-family: Georgia, serif;
+      background-color: #fafafa;
+    }
+    header {
+      background-color: #34495e;
+      color: #ecf0f1;
+    }
+    .highlight-match {
+      background-color: #c5e0fc;
+    }
+    .highlight-diverge {
+      background-color: #f4e6ff;
+    }
+    .note-box {
+      background-color: #e3f2fd;
+    }
+    footer {
+      background-color: #2c3e50;
+      color: #bdc3c7;
+      font-size: 0.9em;
+    }
+    footer a {
+      color: #3498db;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Page header: identifies topic and context -->
+  <header>
+    <h1>Interaction Analysis</h1>
+    <p>Norman (1988) vs. GOMS (1983): Enable Wi-Fi (iPhone 13 / Samsung S25)</p>
+  </header>
+
+  <!-- Primary navigation: consistent across all site pages -->
+  <nav aria-label="Primary navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="contact.html">Contact</a></li>
+
+      <!-- Current page indicated for screen reader orientation -->
+      <li><a href="analysis.html" aria-current="page">Interaction Analysis</a></li>
+      <li><a href="norman2klm.html">Norman–GOMS–KLM</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main landmark: unique content of this page -->
+  <main>
+
+    <section class="note-box">
+      <h2>Introduction</h2>
+      <p>
+        This analysis compares two foundational HCI frameworks using content from
+        <strong>Dix et al., Human–Computer Interaction</strong> (Ch. 9: Evaluation Techniques; 
+        Ch. 12: Cognitive Models, p. 437).
+      </p>
+      <p>
+        <strong>Norman's Execution-Evaluation Cycle</strong> describes user interaction as a 
+        seven-stage process involving goal formation, execution (plan, specify, perform), and 
+        evaluation (perceive, interpret, compare).
+      </p>
+      <p>
+        <strong>GOMS</strong> (Goals, Operators, Methods, Selection rules) models expert, 
+        error-free task performance by decomposing activities into hierarchical goals and 
+        primitive operators.
+      </p>
+    </section>
+
+    <section>
+      <h2>Enable Wi-Fi on Smartphone</h2>
+      <p>
+        enabling Wi-Fi using the quick settings toggle on 
+        a modern smartphone (iOS or Android).
+      </p>
+    </section>
+
+    <section>
+      <h2>Norman vs. GOMS Comparison</h2>
+
+      <table border="1">
+        <caption>
+          Mapping Norman's Seven Stages to GOMS components for Wi-Fi activation task
+        </caption>
+
+        <thead>
+          <tr>
+            <th scope="col">Norman Stage</th>
+            <th scope="col">Description (Dix et al.)</th>
+            <th scope="col">GOMS Component</th>
+            <th scope="col">Alignment</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr class="highlight-match">
+            <th scope="row">1. Goal Formation</th>
+            <td>
+              User forms intention: "I want Wi-Fi enabled to access the internet."
+              This addresses the Gulf of Execution—determining what needs to be accomplished.
+            </td>
+            <td>
+              <strong>GOAL:</strong> Enable-Wi-Fi
+              <br><br>
+              Top-level objective in the GOMS goal hierarchy.
+            </td>
+            <td>
+              <strong>Direct Match</strong>
+              <br>
+              Both models begin with explicit goal representation.
+            </td>
+          </tr>
+
+          <tr class="highlight-match">
+            <th scope="row">2. Forming Intention</th>
+            <td>
+              User decides on approach: "I will use Control Center rather than Settings app."
+              This is strategic planning before detailed action specification.
+            </td>
+            <td>
+              <strong>METHOD:</strong> Use-Quick-Toggle
+              <br><br>
+              Sequence: swipe down, locate toggle, tap icon.
+              <br><br>
+              <strong>Selection Rule:</strong> IF unlocked AND quick-access-available 
+              THEN Use-Quick-Toggle ELSE Use-Settings-Menu
+            </td>
+            <td>
+              <strong>Conceptual Match</strong>
+              <br>
+              Norman's "intention" becomes GOMS method. Selection rules formalize the 
+              choice logic that Norman treats as implicit planning.
+            </td>
+          </tr>
+
+          <tr class="highlight-diverge">
+            <th scope="row">3. Specifying Action Sequence</th>
+            <td>
+              User translates intention into specific interface actions: identify the Wi-Fi 
+              icon location, plan finger movement trajectory.
+              <br><br>
+              This involves visual search and cognitive preparation—bridging the Gulf of Execution.
+            </td>
+            <td>
+              <strong>Not explicitly modeled</strong>
+              <br><br>
+              GOMS assumes the user already knows which operators to execute. Visual search 
+              and cognitive preparation are abstracted away or collapsed into execution.
+            </td>
+            <td>
+              <strong>Key Divergence</strong>
+              <br>
+              Norman emphasizes cognitive work of translating goals into executable actions. 
+              GOMS models assume this mapping is already known (expert user assumption).
+            </td>
+          </tr>
+
+          <tr class="highlight-match">
+            <th scope="row">4. Executing Action</th>
+            <td>
+              Physical motor action: finger taps the Wi-Fi toggle icon on screen.
+              <br><br>
+              This is the observable, measurable action that completes the execution phase.
+            </td>
+            <td>
+              <strong>OPERATOR:</strong> Tap-icon
+              <br><br>
+              Primitive physical action. In KLM (Keystroke-Level Model), this decomposes to:
+              <br>
+              M (mental preparation) + P (pointing) + K (keystroke/tap)
+              <br><br>
+              Estimated time: M(1.35s) + P(1.1s) + K(0.2s) = 2.65 seconds
+            </td>
+            <td>
+              <strong>Direct Match</strong>
+              <br>
+              Both models recognize physical execution as a distinct, measurable phase. 
+              KLM provides empirical timing estimates (Dix et al., p. 437).
+            </td>
+          </tr>
+
+          <tr class="highlight-diverge">
+            <th scope="row">5. Perceiving System State</th>
+            <td>
+              User observes system feedback: toggle changes from gray to blue, Wi-Fi icon 
+              appears in status bar.
+              <br><br>
+              This sensory input begins the evaluation phase.
+            </td>
+            <td>
+              <strong>Not modeled</strong>
+              <br><br>
+              GOMS assumes perfect, instantaneous perception. No time allocated for 
+              observing or processing visual feedback.
+            </td>
+            <td>
+              <strong>Fundamental Divergence</strong>
+              <br>
+              Norman models the Gulf of Evaluation—difficulty interpreting system state. 
+              GOMS ignores this entirely, assuming transparent feedback.
+            </td>
+          </tr>
+
+          <tr class="highlight-diverge">
+            <th scope="row">6. Interpreting System State</th>
+            <td>
+              User interprets feedback meaning: "Blue toggle means Wi-Fi is now active. 
+              The icon confirms connection."
+              <br><br>
+              This requires understanding interface conventions and mappings.
+            </td>
+            <td>
+              <strong>Not modeled</strong>
+              <br><br>
+              GOMS assumes users instantly understand what system states mean. 
+              Interpretation cost is zero.
+            </td>
+            <td>
+              <strong>Fundamental Divergence</strong>
+              <br>
+              Norman emphasizes cognitive work of mapping perceived state to meaning. 
+              Critical for analyzing interface clarity and learnability.
+            </td>
+          </tr>
+
+          <tr class="highlight-diverge">
+            <th scope="row">7. Evaluating Outcome</th>
+            <td>
+              User compares result against original goal: "Is Wi-Fi enabled? Can I access 
+              the internet?"
+              <br><br>
+              Success closes the action cycle; failure initiates another cycle.
+            </td>
+            <td>
+              <strong>Not modeled</strong>
+              <br><br>
+              GOMS assumes error-free performance. Goal satisfaction is automatic upon 
+              operator completion.
+            </td>
+            <td>
+              <strong>Fundamental Divergence</strong>
+              <br>
+              Norman's evaluation phase has no GOMS equivalent. GOMS cannot model 
+              troubleshooting, confusion, or goal-outcome mismatches.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+    </section>
+
+    
+    
+
+  </main>
+
+  <!-- Footer: supplementary navigation -->
+  <footer>
+    <p><a href="index.html">Back to Home</a></p>
+  </footer>
+
+</body>
+</html>

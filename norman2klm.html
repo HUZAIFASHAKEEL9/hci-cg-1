@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Norman vs. GOMS vs. KLM | Cognitive Models</title>
+
+  <style>
+    body {
+      font-family: Georgia, serif;
+      background-color: #f9f9f9;
+    }
+    header {
+      background-color: #2c3e50;
+      color: #ecf0f1;
+    }
+    .row-norman { background-color: #fff3cd; }
+    .row-goms   { background-color: #e7f3ff; }
+    .row-klm    { background-color: #e9f7ef; }
+    .key-takeaway {
+      background-color: #fffbea;
+    }
+    .intro-box {
+      background-color: #e8f4f8;
+    }
+    footer {
+      background-color: #34495e;
+      color: #bdc3c7;
+      font-size: 0.9em;
+    }
+    footer a {
+      color: #3498db;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Norman vs. GOMS vs. KLM</h1>
+    <p>Comparing Three Cognitive Models for Interaction Analysis</p>
+  </header>
+
+  <nav aria-label="Primary navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="analysis.html">Interaction Analysis</a></li>
+      <li><a href="norman2klm.html" aria-current="page">Norman–GOMS–KLM</a></li>
+      
+    </ul>
+  </nav>
+
+  <main>
+
+
+    <section>
+      <h2>Model Comparison</h2>
+
+      <table border="1">
+        <caption>
+          Comparing explanatory power and predictive capability across three cognitive models
+        </caption>
+
+        <thead>
+          <tr>
+            <th scope="col">Model</th>
+            <th scope="col">Type</th>
+            <th scope="col">What It Explains</th>
+            <th scope="col">What It Predicts</th>
+            
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr class="row-norman">
+            <th scope="row">Norman's Action Cycle</th>
+            <td>Descriptive / Qualitative</td>
+            <td>
+              User goals, execution planning, feedback interpretation, 
+              Gulfs of Execution and Evaluation
+            </td>
+            <td>Nothing quantitative</td>
+            
+          </tr>
+
+          <tr class="row-goms">
+            <th scope="row">GOMS</th>
+            <td>Analytical / Hierarchical</td>
+            <td>
+              Task decomposition into Goals, Operators, Methods, Selection rules 
+              for expert users
+            </td>
+            <td>Relative task efficiency</td>
+            
+          </tr>
+
+          <tr class="row-klm">
+            <th scope="row">KLM</th>
+            <td>Predictive / Quantitative</td>
+            <td>
+              Physical execution broken into primitive motor and cognitive operators
+            </td>
+            <td>Task completion time (seconds)</td>
+            
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>KLM Operators (Keystroke-Level Model)</h2>
+
+      <p>
+        KLM decomposes the <strong>execution phase</strong> into seven primitive operators 
+        with empirically measured time values. This model assumes expert, error-free performance 
+        and ignores high-level planning or interpretation (Dix et al., p. 437).
+      </p>
+
+      <table border="1">
+        <caption>
+          Seven KLM operators for predicting execution time
+        </caption>
+
+        <thead>
+          <tr>
+            <th scope="col">Operator</th>
+            <th scope="col">Name</th>
+            <th scope="col">Description</th>
+            <th scope="col">Typical Time</th>
+            <th scope="col">Example</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <th scope="row">K</th>
+            <td>Keystroke</td>
+            <td>Pressing or releasing a key</td>
+            <td>0.2 seconds</td>
+            <td>Typing a letter, pressing Enter</td>
+          </tr>
+
+          <tr>
+            <th scope="row">B</th>
+            <td>Button</td>
+            <td>Pressing or releasing mouse button</td>
+            <td>0.1 seconds</td>
+            <td>Mouse click</td>
+          </tr>
+
+          <tr>
+            <th scope="row">P</th>
+            <td>Pointing</td>
+            <td>Moving cursor to screen target</td>
+            <td>1.1 seconds</td>
+            <td>Moving mouse to icon</td>
+          </tr>
+
+          <tr>
+            <th scope="row">H</th>
+            <td>Homing</td>
+            <td>Moving hands between devices</td>
+            <td>0.4 seconds</td>
+            <td>Moving hand from keyboard to mouse</td>
+          </tr>
+
+          <tr>
+            <th scope="row">D</th>
+            <td>Drawing</td>
+            <td>Drawing line segments</td>
+            <td>Varies (0.9s + 0.16s per segment)</td>
+            <td>Dragging to create a shape</td>
+          </tr>
+
+          <tr>
+            <th scope="row">M</th>
+            <td>Mental preparation</td>
+            <td>Cognitive preparation for action</td>
+            <td>1.35 seconds</td>
+            <td>Deciding which button to click</td>
+          </tr>
+
+          <tr>
+            <th scope="row">R</th>
+            <td>System response</td>
+            <td>Waiting for system to respond</td>
+            <td>Varies by system</td>
+            <td>Loading screen, file save confirmation</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>KLM Example: Correcting a Typo</h2>
+
+      <p>
+        <strong>Task:</strong> User notices a single-character typo in a text editor, 
+        uses the mouse to position the cursor, deletes the wrong character, types the 
+        correction, then repositions the cursor.
+      </p>
+
+      <p><strong>Action Breakdown:</strong></p>
+      <ol>
+        <li>Move hand from keyboard to mouse</li>
+        <li>Point to location after incorrect character</li>
+        <li>Click to position cursor</li>
+        <li>Return hand to keyboard</li>
+        <li>Mentally prepare to delete</li>
+        <li>Press Delete key</li>
+        <li>Type correct character</li>
+        <li>Move hand to mouse</li>
+        <li>Mentally prepare for repositioning</li>
+        <li>Point to new cursor location</li>
+        <li>Click to place cursor</li>
+      </ol>
+
+      <p><strong>KLM Operator Sequence:</strong></p>
+      <pre>
+H[mouse]           (0.4s)  — Hand to mouse
+P                  (1.1s)  — Point to position
+B                  (0.1s)  — Click
+H[keyboard]        (0.4s)  — Hand to keyboard
+M                  (1.35s) — Mental prep for delete
+K[DELETE]          (0.2s)  — Delete key
+K[correction]      (0.2s)  — Type correct character
+H[mouse]           (0.4s)  — Hand to mouse
+M                  (1.35s) — Mental prep for pointing
+P                  (1.1s)  — Point to new location
+B                  (0.1s)  — Click
+
+Total predicted time: 6.7 seconds
+      </pre>
+
+      <p>
+        This demonstrates KLM's strength: quantitative prediction of expert execution time. 
+        However, it does <em>not</em> model learning, errors, or interpretation—the focus 
+        of Norman's model.
+      </p>
+    </section>
+
+    <section class="key-takeaway">
+      <h2>Key Insights</h2>
+
+      <article>
+        <h3>Why KLM Has Only Seven Operators</h3>
+        <p>
+          KLM models <strong>execution</strong>, not planning or evaluation. It assumes 
+          the user already knows what to do (expert performance) and focuses solely on 
+          the time cost of physical and minimal cognitive actions.
+        </p>
+      </article>
+
+      <article>
+        <h3>Complementary Models</h3>
+        <p>
+          Use <strong>Norman</strong> for identifying design problems (gulfs, feedback issues). 
+          Use <strong>GOMS</strong> for comparing alternative task structures. 
+          Use <strong>KLM</strong> for benchmarking and optimizing execution speed.
+        </p>
+      </article>
+
+      <article>
+        <h3>Limitations</h3>
+        <p>
+          All three models assume rational, goal-directed users. They do not address 
+          emotional responses, exploratory behavior, collaborative work, or accessibility 
+          barriers—critical considerations in modern HCI.
+        </p>
+      </article>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      Source: Dix, A., Finlay, J., Abowd, G., &amp; Beale, R. (2004). 
+      <em>Human–Computer Interaction</em> (3rd ed.). Chapter 12, p. 437.
+    </p>
+    <p>
+      <a href="index.html">Back to Home</a> | 
+      <a href="analysis.html">View Norman vs GOMS Analysis</a>
+    </p>
+  </footer>
+
+</body>
+</html>

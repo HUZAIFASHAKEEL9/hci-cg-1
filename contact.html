@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Character encoding for consistent text rendering -->
+  <meta charset="UTF-8">
+
+  <!-- Page title shown in browser tab and announced by screen readers -->
+  <title>Don Norman | Contact</title>
+</head>
+<style>
+    body { 
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+    }
+    header { 
+      background-color: #2c3e50;
+      color: #ecf0f1;
+    }
+    .contact-info {
+      background-color: #e8f5e9;
+    }
+    footer {
+      background-color: #34495e;
+      color: #bdc3c7;
+      font-size: 0.9em;
+    }
+  </style>
+<body>
+
+  <!-- Page header: identifies the page purpose -->
+  <header>
+    <h1>Contact</h1>
+    <p>Get in touch with Don Norman</p>
+  </header>
+
+  <!-- Primary navigation: identical structure across all pages -->
+  <nav aria-label="Primary navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="cv.html">CV</a></li>
+
+      <!-- Current page is indicated using aria-current -->
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+
+      <li><a href="analysis.html">Interaction Analysis</a></li>
+      <li><a href="norman2klm.html">Norman–GOMS–KLM</a></li>
+      
+
+    </ul>
+  </nav>
+
+  <!-- Main landmark: primary content of this page -->
+  <main>
+    <section class="contact-info">
+      <h2>Contact Information</h2>
+      <p>
+        <strong>Email:</strong> don@jnd.org<br>
+        <strong>Website:</strong> <a href="https://www.jnd.org">www.jnd.org</a><br>
+        <strong>Affiliation:</strong> University of California, San Diego<br>
+        <strong>Consulting:</strong> <a href="https://www.nngroup.com">Nielsen Norman Group</a>
+      </p>
+    </section>
+    <section>
+      <h2>Send a Message</h2>
+    <form action="#" method="post">
+      
+      <!-- Groups related form controls and provides context -->
+      <fieldset>
+        <legend>Contact Form</legend>
+
+        <!-- Label explicitly associated with its input -->
+        <label for="name">Name</label><br>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="email">Email</label><br>
+        <input type="text" id="email" name="email"><br><br>
+
+        <label for="subject">Subject</label><br>
+        <input type="text" id="subject" name="subject"><br><br>
+
+        <!-- Textarea with clear label for screen readers -->
+        <label for="message">Message</label><br>
+        <textarea id="message" name="message" rows="5" cols="30"></textarea><br><br>
+
+        <!-- Submit button is keyboard accessible by default -->
+        <button type="submit">Send</button>
+      </fieldset>
+
+    </form>
+  </section>
+  </main>
+
+  <!-- Footer provides supplementary information -->
+  <footer>
+  <p><a href="index.html">Back to Home</a></p>
+  </footer>
+
+</body>
+</html>
